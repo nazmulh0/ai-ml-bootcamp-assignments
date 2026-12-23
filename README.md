@@ -16,3 +16,4 @@ Each folder pairs the original assignment questions with my submission. The note
 | 08 | [Git and GitHub practice](08-git-and-github/) | [Question](08-git-and-github/question.txt) | [Repository](https://github.com/nazmulh0/git-practice-nazmul) · [Submission](08-git-and-github/submission.md) |
 | 09 | [Housing price regression](09-housing-regression/) | [Question](09-housing-regression/question.txt) | [Notebook](09-housing-regression/Python_Basics_Assignment_9_NazmulHossain.ipynb) |
 | 10 | [Diabetes detection](10-diabetes-detection/) | [Question](10-diabetes-detection/question.txt) | [Notebook](10-diabetes-detection/Python_Basics_Assignment_10_NazmulHossain.ipynb) |
+| 11 | [Diabetes prediction model comparison](11-diabetes-prediction/) | [Question](11-diabetes-prediction/question.txt) | [Notebook](11-diabetes-prediction/Python_Basics_Assignment_11_NazmulHossain.ipynb) |

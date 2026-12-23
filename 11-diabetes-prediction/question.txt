@@ -1,0 +1,157 @@
+Exam Assignment: Diabetes Prediction Model
+
+📚 Dataset
+
+Use the Pima Indians Diabetes Dataset
+
+🔗 https://www.kaggle.com/datasets/uciml/pima-indians-diabetes-database
+
+🎯 Objective
+
+Train a Machine Learning classification model to predict whether a patient has diabetes based on medical attributes.
+
+Students must complete the assignment in Google Colab and submit the Colab notebook link with "Anyone with the link can view" access.
+
+🔧 Instructions
+
+1️⃣ Data Loading & Exploration
+
+●Load the dataset and perform basic exploration.
+
+●7Tasks to include:
+
+●Load dataset using Pandas
+
+●Show first few rows (head())
+
+●Check dataset shape
+
+●Check for missing values
+
+●Show basic statistics (describe())
+
+●Any other u feel necessary
+
+2️⃣ Data Preprocessing
+
+Prepare the data for training.
+
+Steps:
+
+●Separate features (X) and target (y)
+
+●Perform Train/Test Split
+
+Example:
+
+●80% Training
+
+●20% Testing
+
+3️⃣ Model Training
+
+Train at least 2 different classification models from the list below.
+
+●Choose any two or more:
+
+●Logistic Regression
+
+●Random Forest
+
+●Support Vector Machine (SVM)
+
+●Decision Tree
+
+●K-Nearest Neighbors (KNN)
+
+Model Evaluation
+
+Evaluate each model using the following metrics:
+
+●Accuracy
+
+●Precision
+
+●Recall
+
+●F1 Score
+
+●ROC-AUC Score
+
+Students must also plot the ROC Curve for the models.
+
+Example metrics code concept:
+
+accuracy_score
+
+precision_score
+
+recall_score
+
+f1_score
+
+roc_auc_score
+
+Plot:
+
+●ROC Curve
+
+●Compare models visually
+
+Best Model Selection
+
+●Compare performance of all models
+
+●Choose the best performing model
+
+Save the model using joblib
+
+Example:
+
+import joblib
+
+joblib.dump(model, "diabetes_model.pkl")
+
+📊 Expected Output
+
+●Students should show:
+
+●Dataset exploration
+
+●Data preprocessing
+
+●Training of at least 2 models
+
+●Evaluation metrics
+
+●ROC Curve visualization
+
+●ROC-AUC score comparison
+
+●Saving the best model
+
+🗂 Submission Checklist
+
+Students must submit:
+
+✅ Google Colab Notebook
+
+✅ Dataset loaded and processed
+
+✅ At least 2 models trained
+
+✅ Evaluation metrics printed
+
+✅ ROC Curve plotted
+
+✅ ROC-AUC score calculated
+
+✅ Best model saved using joblib
+
+📤 Submission Instructions
+
+Submit:
+
+●Google Colab Notebook Link
+
+●Access must be set to "Anyone with the link can view"

@@ -1,0 +1,241 @@
+Module 8
+
+Git & GitHub Practical Assignment
+
+Objective
+
+Students must:
+
+Create and manage a GitHub repository
+
+Use Git locally
+
+Make multiple commits
+
+Work with branches
+
+Merge branches
+
+Push code to GitHub
+
+Follow proper folder structure
+
+Submit a public repository link
+
+Task 1: Create a Public GitHub Repository
+
+Instructions:
+
+Create a new repository on GitHub
+
+Repository name:
+
+git-practice-yourname
+
+Example: git-practice-tahmid
+
+Make sure:
+
+✅ Public repository
+
+❌ Do NOT initialize with README
+
+Copy the HTTPS URL
+
+ Task 2: Initialize Local Project
+
+Create this project structure locally:
+
+git-practice-yourname/
+
+│
+
+├── README.md
+
+├── .gitignore
+
+├── src/
+
+│   ├── main.py
+
+│   └── utils.py
+
+│
+
+└── docs/
+
+    └── project-description.md
+
+Steps they must follow (MANDATORY)
+
+mkdir git-practice-yourname
+
+cd git-practice-yourname
+
+git init
+
+Task 3: First Commit
+
+Add:
+
+1️⃣ README.md
+
+Write:
+
+Project Title
+
+Your Name
+
+What this project does
+
+2️⃣ index.js / main.py
+
+Write a simple program:
+
+Print your name
+
+Print today’s date
+
+Then:
+
+git add .
+
+git commit -m "Initial commit: project structure and basic program"
+
+Task 4: Add .gitignore
+
+Create .gitignore
+
+If Python:
+
+pycache/
+
+.env
+
+Then:
+
+git add .gitignore
+
+git commit -m "Add gitignore file"
+
+✅ Task 5: Create and Work on a Branch
+
+Create new branch:
+
+git branch feature/calculator
+
+git checkout feature/calculator
+
+OR
+
+git checkout -b feature/calculator
+
+Inside utils.js / utils.py:
+
+Create:
+
+add(a, b)
+
+subtract(a, b)
+
+Call them main file.
+
+Then:
+
+git add .
+
+git commit -m "Add basic calculator functions"
+
+✅ Task 6: Switch Back and Merge
+
+git checkout main
+
+git merge feature/calculator
+
+If merge successful:
+
+git branch -d feature/calculator
+
+✅ Task 7: Push to GitHub
+
+Connect repo:
+
+git remote add origin <your-repo-url>
+
+git branch -M main
+
+git push -u origin main
+
+Task 8: Make 3 More Commits (Required)
+
+Students must:
+
+Improve README formatting
+
+Add one more function (multiply or divide)
+
+Update project-description.md
+
+Each must be separate commits:
+
+git add .
+
+git commit -m "Improve README formatting"
+
+Task 9: Create Another Branch
+
+Create:
+
+git checkout -b feature/error-handling
+
+Add basic error handling to the calculator.
+
+Commit it.
+
+Merge it back into main.
+
+📁 Required Folder Structure (Final)
+
+git-practice-yourname/
+
+│
+
+├── README.md
+
+├── .gitignore
+
+├── src/
+
+│   ├── main.py
+
+│   └── utils.py
+
+│
+
+└── docs/
+
+    └── project-description.md
+
+Rules
+
+Minimum 8 commits
+
+At least 2 branches
+
+Proper commit messages (no “update” or “fix” only)
+
+Repository must be PUBLIC
+
+Must push to GitHub
+
+Must follow folder structure
+
+Final Submission
+
+Students must submit:
+
+Full Name:
+
+GitHub Username:
+
+Repository Link (Public):

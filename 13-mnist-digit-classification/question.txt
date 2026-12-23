@@ -1,0 +1,69 @@
+Deep Learning Project: Handwritten Digit Classifier (MNIST)
+
+📌 Objective:
+
+Build and evaluate a deep learning model that classifies handwritten digits (0–9) using the MNIST dataset. This project will reinforce core deep learning concepts such as data preprocessing, batch normalization, dropout regularization, and model evaluation through visual metrics.
+
+✅ Project Requirements:
+
+1. Dataset Loading
+
+Use the MNIST dataset available directly from TensorFlow/Keras.
+
+Command to load the data:
+
+from tensorflow.keras.datasets import mnist
+
+(x_train, y_train), (x_test, y_test) = mnist.load_data()
+
+2. Preprocessing
+
+Normalize the input data (x_train, x_test) to the range [0, 1].
+
+Flatten the 28x28 images if using a dense neural network.
+
+3. Model Architecture
+
+Build a deep neural network using TensorFlow/Keras.
+
+Your model must include:
+
+2–3 Hidden Layers
+
+Batch Normalization layers after at least one or more hidden layers
+
+Dropout to reduce overfitting (apply it after some layers)
+
+4. Training
+
+Compile the model with appropriate loss and optimizer (categorical_crossentropy, adam, etc.).
+
+Train with validation split.
+
+Train for multiple epochs (e.g., 10–20), and collect history for plotting.
+
+5. Visualization
+
+Plot training vs. validation accuracy over epochs.
+
+Optional: Also plot training vs. validation loss.
+
+6. Evaluation
+
+Predict on the test set (x_test) and report final test accuracy.
+
+7. Submission Instructions
+
+Upload your code to Google Colab.
+
+Make the Colab notebook publicly accessible via link sharing.
+
+Do NOT upload the .ipynb file. Only share the Colab link.
+
+Ensure the notebook is clean, well-commented, and includes:
+
+A clear introduction
+
+Code sections for each step
+
+Plots and evaluation results

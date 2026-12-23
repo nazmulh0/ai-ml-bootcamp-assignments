@@ -8,3 +8,4 @@ Each folder pairs the original assignment questions with my submission. The note
 | ---: | --- | --- | --- |
 | 01 | [Python mini projects](01-python-mini-projects/) | [Question](01-python-mini-projects/question.txt) | [Notebook](01-python-mini-projects/Python_Basics_Assignment_1_NazmulHossain.ipynb) |
 | 02 | [Loops and string processing](02-loops-and-strings/) | [Question](02-loops-and-strings/question.txt) | [Notebook](02-loops-and-strings/Python_Basics_Assignment_2_NazmulHossain.ipynb) |
+| 03 | [Advanced loops and data structures](03-python-data-structures/) | [Question](03-python-data-structures/question.txt) | [Notebook](03-python-data-structures/Python_Basics_Assignment_3_NazmulHossain.ipynb) |

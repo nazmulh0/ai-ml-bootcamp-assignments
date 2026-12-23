@@ -23,3 +23,6 @@ Each folder pairs the original assignment questions with my submission. The note
 | 15 | [Dense networks vs. CNNs on Fashion-MNIST](15-fashion-mnist-cnn/) | [Question](15-fashion-mnist-cnn/question.txt) | [Notebook](15-fashion-mnist-cnn/Python_Basics_Assignment_15_NazmulHossain.ipynb) |
 | 16 | [People tracking, counting and heatmaps](16-people-flow-detection/) | [Question](16-people-flow-detection/question.txt) | [Notebook](16-people-flow-detection/Assignment_16_People_Flow_Detection.ipynb) · [Notes](16-people-flow-detection/Python_Basics_Assignment_16_NazmulHossain.ipynb) · [Video](16-people-flow-detection/output_people_flow.mp4) · [Heatmap](16-people-flow-detection/final_heatmap.png) |
 | 17 | [Heart disease prediction API with FastAPI and Docker](17-heart-disease-api/) | [Question](17-heart-disease-api/question.txt) | [Repository](https://github.com/nazmulh0/heart-disease-prediction-api) |
+| 18 | [IMDB sentiment analysis](18-imdb-sentiment-analysis/) | [Question](18-imdb-sentiment-analysis/question.txt) | [Notebook](18-imdb-sentiment-analysis/Module13_IMDB_Sentiment_NazmulHossain.ipynb) |
+
+The IMDB notebook for Assignment 18 has `Module13` in its original filename. Assignment 13 covers MNIST digit classification.

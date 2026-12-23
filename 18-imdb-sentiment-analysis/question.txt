@@ -1,0 +1,107 @@
+Module 18 Assignment: Sentiment Analysis on Product Reviews (IMDB) || Customer Segmentation Analysis
+
+Submission: Share a public, view-only Google Colab link in the class portal. Make sure Anyone with the link → Viewer is enabled.
+
+Project Description
+
+In this assignment, you will work on sentiment analysis using the IMDB movie reviews dataset. The dataset contains 50,000 reviews equally divided into positive and negative sentiments. Your task is to build models that can classify whether a given review expresses a positive or negative opinion.
+
+The focus of this project is on understanding how different text representation methods affect classification performance.
+
+Tasks
+
+Dataset Loading
+
+Use the IMDB dataset. You may load it using either of the following:
+
+Option A — Hugging Face Datasets
+
+ !pip install datasets
+
+from datasets import load_dataset
+
+imdb = load_dataset("imdb")
+
+ Option B — TensorFlow Datasets
+
+ import tensorflow_datasets as tfds
+
+imdb = tfds.load("imdb_reviews", as_supervised=True)
+
+Preprocessing
+
+ Perform basic preprocessing such as lowercasing, removing HTML tags/punctuation, and tokenization (as required by each method).
+
+Vectorization Methods
+
+ Apply and compare the following approaches:
+
+● TF–IDF (Term Frequency – Inverse Document Frequency)
+
+● Word2Vec embeddings
+
+● BERT embeddings
+
+Model Training & Evaluation
+
+●Train sentiment classifiers using the above feature representations.
+
+●Evaluate on a held-out test set.
+
+●Compare models based on accuracy and other relevant metrics (precision, recall, F1).
+
+Comparison & Analysis
+
+●Prepare a simple results table comparing performance of the three approaches.
+
+●Write a short analysis (5–10 bullet points) highlighting:
+
+■Which approach worked best and why.
+
+■Trade-offs in terms of accuracy, training time, and resource usage.
+
+■Observations about common errors.
+
+Deliverables
+
+1. Google Colab Notebook (public, view-only) containing:
+
+●Data loading and preprocessing
+
+●Implementation of the three methods (TF–IDF, Word2Vec, BERT)
+
+●Evaluation metrics and comparison table
+
+●A brief written conclusion (300–500 words)
+
+2. Notebook naming format:
+
+Module13_IMDB_Sentiment_<YourName>.ipynb
+
+Submission: Share the public Colab link with Anyone with the link → Viewer enabled.
+
+Grading Rubric (100 pts)
+
+●Data Loading & Preprocessing (10 pts)
+
+●TF–IDF Model (20 pts)
+
+●Word2Vec Model (20 pts)
+
+●BERT Embedding Model (20 pts)
+
+●Evaluation + Comparison Table (20 pts)
+
+●Write-up & Clarity (10 pts)
+
+Notes
+
+●Keep preprocessing consistent between train/validation/test sets.
+
+●Use fixed random seeds for reproducibility.
+
+●Ensure proper separation between training, validation, and test data.
+
+●Try to balance between model performance and runtime efficiency in Colab.
+
+Good luck! 🚀

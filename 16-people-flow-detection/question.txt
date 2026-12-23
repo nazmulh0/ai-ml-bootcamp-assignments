@@ -1,0 +1,79 @@
+Project: People Flow Detection using Object Tracking & Heatmap Visualization || Object Tracking Project
+
+🎥 📎 Video Link
+
+https://media.roboflow.com/supervision/video-examples/people-walking.mp4
+
+🎯 Objective:
+
+Build a system that:
+
+Counts how many people enter or exit a defined area based on movement across two lines.
+
+Draws two horizontal lines across the video.
+
+Tracks people across frames, detects their direction, and counts them as:
+
+IN – If they come from the top and cross the upper line going down.
+
+OUT – If they come from the bottom and cross the lower line going up.
+
+Generates a heatmap of motion or presence intensity throughout the video.
+
+✅ Required Features:
+
+People Detection
+
+Use any pre-trained model yolo to detect humans.
+
+Use bounding boxes to track people.
+
+Tracking
+
+Use a tracker like SORT, DeepSORT, or ByteTrack to maintain unique identities across frames.
+
+Maintain a dictionary of object IDs with their previous positions.
+
+Counting Logic
+
+Define two horizontal lines in the frame Use : https://polygonzone.roboflow.com/
+
+For each person:
+
+If their trajectory moves down and crosses the upper line, count as IN.
+
+If their trajectory moves up and crosses the lower line, count as OUT.
+
+Heatmap
+
+Generate a heatmap that shows areas of most movement or presence using people’s bounding box centers.
+
+Display the final heatmap as an overlay or separate image.
+
+📊 Expected Output:
+
+Video with:
+
+Bounding boxes + ID on each person.
+
+IN and OUT counters shown live.
+
+The two lines drawn and color coded.
+
+Final heatmap visualization at the end.
+
+📁 Deliverables:
+
+Python script or Colab notebook
+
+Output video with live counters
+
+Final saved heatmap
+
+Clear README with:
+
+Your detection method
+
+Line coordinates
+
+Logic explanation for IN/OUT

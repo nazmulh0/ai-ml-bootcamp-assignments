@@ -1,0 +1,93 @@
+Project Assignment || Image Classification with Deep Learning and CNNs
+
+1. Objective
+
+Build an image classifier twice: first with a plain fully-connected neural network, then with a Convolutional Neural Network (CNN). Compare the two models and explain why CNNs perform better on images.
+
+2. Dataset (choose one)
+
+Option 1: Fashion-MNIST (Beginner)
+
+28×28 grayscale clothing images, 10 classes.
+
+Download: https://github.com/zalandoresearch/fashion-mnist
+
+Or load directly in Python:
+
+from tensorflow.keras.datasets import fashion_mnist
+
+(X_train, y_train), (X_test, y_test) = fashion_mnist.load_data()
+
+Option 2: CIFAR-10 (Intermediate)
+
+32×32 color images of objects and animals, 10 classes.
+
+Download: https://www.cs.toronto.edu/~kriz/cifar.html
+
+Or load directly in Python:
+
+from tensorflow.keras.datasets import cifar10
+
+(X_train, y_train), (X_test, y_test) = cifar10.load_data()
+
+3. Tasks
+
+Part A: Data Preparation (10%)
+
+•      Load the dataset and display 10 sample images with their labels.
+
+•      Normalize pixel values to the range 0–1.
+
+•      Create train, validation and test splits.
+
+Part B: Baseline Neural Network (25%)
+
+•      Build a fully-connected network: Flatten → Dense layers (ReLU) → Softmax.
+
+•      Choose a suitable loss function and optimizer, then train the model.
+
+•      Plot training vs. validation loss and accuracy.
+
+Part C: CNN Model (30%)
+
+•      Build a CNN with at least 2 Conv2D + MaxPooling blocks, followed by Dense layers.
+
+•      Add Dropout or Batch Normalization to reduce overfitting.
+
+•      Train the model and plot the same curves as Part B.
+
+Part D: Evaluation and Comparison (20%)
+
+•      Report test accuracy for both models.
+
+•      Report the number of trainable parameters for both models.
+
+•      Show a confusion matrix for the CNN.
+
+•      Show 5 images the CNN misclassified and explain why you think it failed.
+
+Part E: Reflection (15%)
+
+Write 300–400 words answering:
+
+•      Why does the CNN outperform the dense network, even with fewer parameters?
+
+•      What did you observe about overfitting?
+
+•      What would you try next to improve accuracy?
+
+4. Submission Instructions
+
+Upload your code to Google Colab.
+
+Make the Colab notebook publicly accessible via link sharing.
+
+Do NOT upload the .ipynb file. Only share the Colab link.
+
+Ensure the notebook is clean, well-commented, and includes:
+
+A clear introduction
+
+Code sections for each step
+
+Plots and evaluation results

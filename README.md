@@ -20,3 +20,4 @@ Each folder pairs the original assignment questions with my submission. The note
 | 12 | [Iris clustering and PCA](12-iris-clustering-and-pca/) | [Question](12-iris-clustering-and-pca/question.txt) | [Notebook](12-iris-clustering-and-pca/Python_Basics_Assignment_12_NazmulHossain.ipynb) |
 | 13 | [MNIST handwritten digit classification](13-mnist-digit-classification/) | [Question](13-mnist-digit-classification/question.txt) | [Notebook](13-mnist-digit-classification/Python_Basics_Assignment_13_NazmulHossain.ipynb) |
 | 14 | [Dog vs. cat image classification](14-dog-vs-cat-classification/) | [Question](14-dog-vs-cat-classification/question.txt) | [Notebook](14-dog-vs-cat-classification/Python_Basics_Assignment_14_NazmulHossain.ipynb) |
+| 15 | [Dense networks vs. CNNs on Fashion-MNIST](15-fashion-mnist-cnn/) | [Question](15-fashion-mnist-cnn/question.txt) | [Notebook](15-fashion-mnist-cnn/Python_Basics_Assignment_15_NazmulHossain.ipynb) |

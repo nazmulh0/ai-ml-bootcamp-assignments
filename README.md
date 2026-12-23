@@ -12,3 +12,4 @@ Each folder pairs the original assignment questions with my submission. The note
 | 04 | [Functions, files and object-oriented programming](04-functions-files-and-oop/) | [Question](04-functions-files-and-oop/question.txt) | [Notebook](04-functions-files-and-oop/Python_Basics_Assignment_4_NazmulHossain.ipynb) |
 | 05 | [Online shopping cart](05-shopping-cart/) | [Question](05-shopping-cart/question.txt) | [Notebook](05-shopping-cart/Python_Basics_Assignment_5_NazmulHossain.ipynb) |
 | 06 | [Exploratory analysis of Titanic passenger data](06-titanic-eda/) | [Question](06-titanic-eda/question.txt) | [Notebook](06-titanic-eda/Python_Basics_Assignment_6_NazmulHossain.ipynb) |
+| 07 | [Heart disease data analysis with pandas](07-heart-disease-analysis/) | [Question](07-heart-disease-analysis/question.txt) | [Notebook](07-heart-disease-analysis/Python_Basics_Assignment_7_NazmulHossain.ipynb) |

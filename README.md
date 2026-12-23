@@ -15,3 +15,4 @@ Each folder pairs the original assignment questions with my submission. The note
 | 07 | [Heart disease data analysis with pandas](07-heart-disease-analysis/) | [Question](07-heart-disease-analysis/question.txt) | [Notebook](07-heart-disease-analysis/Python_Basics_Assignment_7_NazmulHossain.ipynb) |
 | 08 | [Git and GitHub practice](08-git-and-github/) | [Question](08-git-and-github/question.txt) | [Repository](https://github.com/nazmulh0/git-practice-nazmul) · [Submission](08-git-and-github/submission.md) |
 | 09 | [Housing price regression](09-housing-regression/) | [Question](09-housing-regression/question.txt) | [Notebook](09-housing-regression/Python_Basics_Assignment_9_NazmulHossain.ipynb) |
+| 10 | [Diabetes detection](10-diabetes-detection/) | [Question](10-diabetes-detection/question.txt) | [Notebook](10-diabetes-detection/Python_Basics_Assignment_10_NazmulHossain.ipynb) |

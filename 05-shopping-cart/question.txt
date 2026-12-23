@@ -1,0 +1,126 @@
+📝 Exam Week – Python Programming
+Total Marks: 30
+
+Question: Online Shopping Cart System (30 Marks)
+
+An e-commerce website wants to develop a basic shopping cart system using Object-Oriented Programming (OOP) in Python.
+
+Each shopping cart belongs to a customer and stores multiple item prices. The system should calculate totals, apply discounts, display cart details, and allow cart combinations.
+
+System Requirements:
+
+Each shopping cart must store:
+
+●Customer name
+
+●A list of item prices added to the cart
+
+The system should be able to:
+
+●Calculate total bill amount
+
+●Apply discount rules
+
+●Display cart details
+
+●Combine two shopping carts
+
+●Perform basic cart operations such as adding and removing items
+
+Part A – Class Creation (7 Marks)
+
+Create a class named ShoppingCart with the following:
+
+Attributes:
+
+●customer_name → Name of the customer (string)
+
+●items → List of item prices (list of numbers)
+
+Constructor:
+
+●Use init() to initialize all attributes correctly
+
+●If no items are provided, initialize with an empty list
+
+Part B – Core Methods Implementation (12 Marks)
+
+Implement the following methods inside the ShoppingCart class:
+
+1. add_item(price)
+
+●Adds a new item price to the cart
+
+●Price must be a positive number
+
+2. remove_item(price)
+
+●Removes one occurrence of the given price from the cart
+
+●If the item does not exist, display a suitable message
+
+3. calculate_total()
+
+●Uses a loop or list comprehension
+
+●Returns the total price of all items in the cart
+
+4. apply_discount()
+
+●Discount rule:
+
+➤Total ≥ 3000 → apply 10% discount
+
+➤Total < 3000 → no discount
+
+●Returns the final payable amount
+
+Part C – Display & Utility Methods (6 Marks)
+1. display_cart()
+
+Prints the following in a well-formatted manner:
+
+●Customer name
+
+●Items in the cart
+
+●Total amount
+
+●Final amount after discount
+
+●Number of items in the cart
+
+2. clear_cart()
+
+●Removes all items from the cart
+
+●Displays a confirmation message
+
+Part D – Operator Overloading ( 3 Marks)
+
+Override the + operator so that:
+
+●Adding two ShoppingCart objects returns a new ShoppingCart
+
+The new cart should:
+
+●Combine both customer names (e.g., Alice & Bob)
+
+●Merge both item lists into one
+
+Part E – Object Usage & Output (2 Marks)
+
+Write Python code to:
+
+1.Create two ShoppingCart objects
+
+2.Add and remove items from both carts
+
+3.Display individual cart details
+
+4.Combine both carts using +
+
+5.Display the combined cart details
+
+Submission Requirement:
+Please share your Google Colab link with “Anyone with the link can view” access enabled.

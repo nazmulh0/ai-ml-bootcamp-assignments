@@ -10,3 +10,4 @@ Each folder pairs the original assignment questions with my submission. The note
 | 02 | [Loops and string processing](02-loops-and-strings/) | [Question](02-loops-and-strings/question.txt) | [Notebook](02-loops-and-strings/Python_Basics_Assignment_2_NazmulHossain.ipynb) |
 | 03 | [Advanced loops and data structures](03-python-data-structures/) | [Question](03-python-data-structures/question.txt) | [Notebook](03-python-data-structures/Python_Basics_Assignment_3_NazmulHossain.ipynb) |
 | 04 | [Functions, files and object-oriented programming](04-functions-files-and-oop/) | [Question](04-functions-files-and-oop/question.txt) | [Notebook](04-functions-files-and-oop/Python_Basics_Assignment_4_NazmulHossain.ipynb) |
+| 05 | [Online shopping cart](05-shopping-cart/) | [Question](05-shopping-cart/question.txt) | [Notebook](05-shopping-cart/Python_Basics_Assignment_5_NazmulHossain.ipynb) |

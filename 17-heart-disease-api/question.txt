@@ -1,0 +1,74 @@
+Assignment: FastAPI + Docker + Deployment (Heart Disease Prediction)
+
+Objective:
+
+Build a simple FastAPI app that serves predictions from a machine learning classifier trained on the Heart Disease Dataset, Dockerize it, and deploy to Render (or any cloud host of your choice). Focus on Docker and deployment, not on achieving high accuracy.
+
+Assignment Details
+1. Data & Model
+
+Download the Heart Disease dataset https://www.kaggle.com/datasets/johnsmith88/heart-disease-dataset
+
+Train a classifier (e.g., Logistic Regression, Random Forest) to predict the presence of heart disease (binary: presence vs absence).
+
+Save it using joblib (e.g., to model/heart_model.joblib).
+
+2. FastAPI App
+
+Create a schemas.py with a Pydantic model for input features (e.g., age, sex, cp, trestbps, chol, fbs, restecg, thalach, exang, oldpeak, slope, ca, thal).
+
+Build endpoints:
+
+GET /health
+
+GET /info (e.g., model type, feature list)
+
+POST /predict (returns heart_disease: true/false)
+
+3. Dockerize Your App
+
+Write a Dockerfile that:
+
+Uses a Python base image
+
+Installs dependencies
+
+Copies the trained model and app code
+
+Runs FastAPI via uvicorn
+
+Add a docker-compose.yml that allows running this app with docker-compose up.
+
+4. Test Locally
+
+Ensure you can:
+
+Build the app: docker-compose build
+
+Run it: docker-compose up
+
+Access Swagger UI at http://localhost:8000/docs
+
+5. Deploy on Render
+
+Push your project to GitHub.
+
+Create a new Web Service on Render:
+
+Language/Environment: Docker
+
+Connect your GitHub repo
+
+Set build context (root if Dockerfile is at project root)
+
+Wait for build and testing.
+
+Once deployed, test the endpoints using curl or Postman.
+
+6. Submission Requirements
+
+GitHub repository link containing:
+
+app/, model/, Dockerfile, docker-compose.yml, requirements.txt, README.md
+
+Live Render deployment URL

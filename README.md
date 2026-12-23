@@ -17,3 +17,4 @@ Each folder pairs the original assignment questions with my submission. The note
 | 09 | [Housing price regression](09-housing-regression/) | [Question](09-housing-regression/question.txt) | [Notebook](09-housing-regression/Python_Basics_Assignment_9_NazmulHossain.ipynb) |
 | 10 | [Diabetes detection](10-diabetes-detection/) | [Question](10-diabetes-detection/question.txt) | [Notebook](10-diabetes-detection/Python_Basics_Assignment_10_NazmulHossain.ipynb) |
 | 11 | [Diabetes prediction model comparison](11-diabetes-prediction/) | [Question](11-diabetes-prediction/question.txt) | [Notebook](11-diabetes-prediction/Python_Basics_Assignment_11_NazmulHossain.ipynb) |
+| 12 | [Iris clustering and PCA](12-iris-clustering-and-pca/) | [Question](12-iris-clustering-and-pca/question.txt) | [Notebook](12-iris-clustering-and-pca/Python_Basics_Assignment_12_NazmulHossain.ipynb) |

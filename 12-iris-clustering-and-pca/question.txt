@@ -1,0 +1,59 @@
+Assignment: Clustering & Dimensionality Reduction
+
+Dataset: Iris Dataset (sklearn.datasets.load_iris)
+
+•Features: Sepal Length, Sepal Width, Petal Length, Petal Width
+
+•Classes: Setosa, Versicolor, Virginica (optional for interpretation)
+
+Instructions: Perform all tasks using Python (NumPy, pandas, scikit-learn, matplotlib/seaborn). Show all code, plots, and interpretations.
+
+Section A: K-Means Clustering & Elbow Method (20)
+
+Task 1 – K-Means & Elbow Method
+
+1.Load the Iris dataset.
+
+2.Apply K-Means clustering.
+
+3.Use the Elbow Method to determine the optimal number of clusters.
+
+4.Plot clusters in 2D (first two features) or 3D (first three features).
+
+Section B: Principal Component Analysis (PCA) (25)
+
+Task 2 – PCA & Visualization
+
+1.Apply PCA on the Iris dataset to reduce it to 2 dimensions.
+
+2.Plot the first two principal components.
+
+3.Show explained variance ratio.
+
+4.Compare clustering results on PCA-reduced data vs original data.
+
+Section C: Hierarchical Clustering (25)
+
+Task 3 – Hierarchical Clustering & Dendrogram
+
+1.Apply Hierarchical Clustering on the Iris dataset.
+
+2.Draw a dendrogram.
+
+3.Compare clusters with K-Means results.
+
+Section D: DBSCAN (25)
+
+Task 4 – DBSCAN Clustering
+
+1.Apply DBSCAN on the Iris dataset.
+
+2.Experiment with different values of eps and min_samples.
+
+3.Plot clusters with noise points highlighted.
+
+4.Compare DBSCAN clusters with K-Means clusters.
+
+Deliverables:
+
+•Google Colab or Notebook link with visible output.

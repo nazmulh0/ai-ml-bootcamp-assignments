@@ -19,3 +19,4 @@ Each folder pairs the original assignment questions with my submission. The note
 | 11 | [Diabetes prediction model comparison](11-diabetes-prediction/) | [Question](11-diabetes-prediction/question.txt) | [Notebook](11-diabetes-prediction/Python_Basics_Assignment_11_NazmulHossain.ipynb) |
 | 12 | [Iris clustering and PCA](12-iris-clustering-and-pca/) | [Question](12-iris-clustering-and-pca/question.txt) | [Notebook](12-iris-clustering-and-pca/Python_Basics_Assignment_12_NazmulHossain.ipynb) |
 | 13 | [MNIST handwritten digit classification](13-mnist-digit-classification/) | [Question](13-mnist-digit-classification/question.txt) | [Notebook](13-mnist-digit-classification/Python_Basics_Assignment_13_NazmulHossain.ipynb) |
+| 14 | [Dog vs. cat image classification](14-dog-vs-cat-classification/) | [Question](14-dog-vs-cat-classification/question.txt) | [Notebook](14-dog-vs-cat-classification/Python_Basics_Assignment_14_NazmulHossain.ipynb) |

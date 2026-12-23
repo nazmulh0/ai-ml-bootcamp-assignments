@@ -1,0 +1,293 @@
+Module - 14 ||  Project: Dog Cat Image Classifier
+
+Topic: Dog vs Cat Image Classification
+
+Submission: Google Colab
+
+Total Marks: 100
+
+Instructions
+
+● 	Use TensorFlow/Keras for all implementations.
+
+● 	Write clean, modular, and well-commented code.
+
+● 	Show all required graphs, metrics, and visualizations.
+
+● 	Unless specified otherwise, use appropriate hyperparameters.
+
+●     Use Markdown (Text) cells to answer all questions that require textual explanations or discussions. Reserve code cells only for programming tasks.
+
+Question 1: Dataset Preparation (15 Marks)
+
+ Instructed to use a relevant Kaggle dataset if the primary dataset is not functional.
+
+You will use the Dog vs Cat dataset from the following GitHub repository.
+
+Step 1: Download the Dataset
+
+Download the dataset using the following command:
+
+git clone https://github.com/laxmimerit/dog-cat-full-dataset.git
+
+After downloading, the dataset will have the following directory structure:
+
+dog-cat-full-dataset/
+
+ └── data/
+
+ 	├── train/
+
+ 	│   ├── cats/
+
+ 	│   └── dogs/
+
+ 	└── test/
+
+     	├── cats/
+
+     	└── dogs/
+
+Using tf.keras.utils.image_dataset_from_directory(), complete the following tasks.
+
+Tasks
+
+Download the dataset using the provided Git command and load the training and test datasets from the appropriate directories. (3)
+
+Split the training dataset into training (80%) and validation (20%) datasets using validation_split. (5)
+
+Resize all images to 224 × 224 during dataset loading. (2)
+
+Display the class names and the number of samples in the training, validation, and test datasets. (2)
+
+Normalize the image pixel values to the range [0, 1]. (2)
+
+Optimize the datasets using prefetch() for efficient training. (1)
+
+Question 2: Data Augmentation (10 Marks)
+
+Create a TensorFlow augmentation pipeline using appropriate preprocessing layers.
+
+Your augmentation pipeline should include:
+
+●     Random Flip
+
+●     Random Rotation
+
+●     Random Zoom
+
+●     At least one additional augmentation of your choice
+
+Tasks
+
+Build the augmentation pipeline. (4)
+
+Apply augmentation only during training. (2)
+
+Display one original image alongside four augmented versions. (4)
+
+Question 3: Custom CNN Model (20 Marks)
+
+Build a CNN from scratch for binary image classification.
+
+Requirements
+
+Your model must include:
+
+●     At least 3 convolutional blocks
+
+●     MaxPooling layers
+
+●     Batch Normalization
+
+●     Dropout
+
+●     Dense classification head
+
+●     Sigmoid output
+
+Tasks
+
+Build the architecture. (7)
+
+Compile the model with a suitable optimizer, loss function, and metrics. (2)
+
+Create and use an EarlyStopping callback with the following configuration:
+
+○     Monitor: val_loss
+
+○     Patience: 3
+
+○     Restore the best model weights (2)
+
+Train the model using the callback. (3)
+
+Plot training and validation accuracy. (3)
+
+Plot training and validation loss. (3)
+
+Question 4: Transfer Learning / Feature Extraction (20 Marks)
+
+Use a pretrained CNN model such as:
+
+●     MobileNetV2
+
+●     EfficientNetB0
+
+●     ResNet50
+
+●     DenseNet121
+
+Requirements
+
+Perform feature extraction (linear probing) by:
+
+●     Loading pretrained ImageNet weights
+
+●     Removing the original classifier
+
+●     Replacing the classification head
+
+●     Freezing the backbone
+
+●     Training only the new classifier
+
+Tasks
+
+Load the pretrained model without the top layer. (3)
+
+Freeze all backbone layers. (3)
+
+Add a new classification head. (4)
+
+Create and use an EarlyStopping callback (monitor='val_loss', patience=3, restore_best_weights=True). (2)
+
+Train only the new classification head. (4)
+
+Explain why freezing the backbone is useful. (4)
+
+Question 5: Full Fine-Tuning (15 Marks)
+
+Choose a different pretrained model than Question 4.
+
+Perform full fine-tuning.
+
+Tasks
+Load the pretrained model. (2)
+
+Replace the classifier. (2)
+
+Unfreeze all layers. (2)
+
+Create and use an EarlyStopping callback (monitor='val_loss', patience=3, restore_best_weights=True). (2)
+
+Fine-tune the entire network. (4)
+
+Explain the difference between feature extraction and full fine-tuning. (3)
+
+Callback Requirement (Applicable to Questions 3–5)
+
+For every training experiment, use the following callback:
+
+early_stopping = tf.keras.callbacks.EarlyStopping(
+
+ 	monitor="val_loss",
+
+ 	patience=3,
+
+ 	restore_best_weights=True
+
+)
+
+This callback must be passed to model.fit() during training.
+
+Question 6: Model Comparison (10 Marks)
+
+Compare the following three models:
+
+●     Custom CNN
+
+●     Feature Extraction Model
+
+●     Fine-Tuned Model
+
+Tasks
+
+Create a comparison table containing:
+
+●     Total Parameters
+
+●     Training Loss
+
+●     Training Accuracy
+
+●     Validation Loss
+
+●     Validation Accuracy
+
+●     Test Loss
+
+●     Test Accuracy
+
+●     Test Precision
+
+●     Test Recall
+
+●     Test F1 Score
+
+(8 Marks)
+
+Based on the results, briefly discuss:
+
+●     Which model performed best?
+
+●     Which model is most computationally efficient?
+
+●     Which model would you deploy in production, and why ? (Open-ended; there may be multiple valid answers.)
+
+(2 Marks)
+
+Question 7: Error Analysis (10 Marks)
+Write a reusable function:
+
+error_analysis(
+
+ 	model,
+
+ 	test_dataset,
+
+ 	class_names
+
+ )
+
+The function should:
+
+Predict on the test dataset. (2)
+
+Show Classification Report (2)
+
+Generate and display a confusion matrix. (3)
+
+Display at least 9 incorrectly classified images with:
+
+○     Actual label
+
+○     Predicted label
+
+○     Prediction probability/confidence (3 Marks)
+
+7. Submission Instructions
+
+Upload your code to Google Colab.
+
+Make the Colab notebook publicly accessible via link sharing.
+
+Do NOT upload the .ipynb file. Only share the Colab link.
+
+Ensure the notebook is clean, well-commented, and includes:
+
+A clear introduction
+
+Code sections for each step
+
+Plots and evaluation results

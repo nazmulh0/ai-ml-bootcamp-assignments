@@ -2,7 +2,7 @@
 
 **Nazmul Hossain** · Ostad AI & ML Engineering Bootcamp · Batch 9
 
-Each folder pairs the original assignment questions with my submission. The notebooks retain their original filenames and saved outputs.
+Each folder includes an assignment brief and its submission. The notebooks retain their original filenames and saved outputs.
 
 | No. | Assignment | Brief | Submission |
 | ---: | --- | --- | --- |
@@ -26,5 +26,6 @@ Each folder pairs the original assignment questions with my submission. The note
 | 18 | [IMDB sentiment analysis](18-imdb-sentiment-analysis/) | [Question](18-imdb-sentiment-analysis/question.txt) | [Notebook](18-imdb-sentiment-analysis/Module13_IMDB_Sentiment_NazmulHossain.ipynb) |
 | 19 | [Transformer emotion classification](19-transformer-emotion-classification/) | [Question](19-transformer-emotion-classification/question.txt) | [Notebook](19-transformer-emotion-classification/Module_19_NazmulHossain.ipynb) |
 | 20 | [TeleSupport AI](20-telesupport-ai/) | [Question](20-telesupport-ai/question.txt) | [Notebook](20-telesupport-ai/Module_20_NazmulHossain.ipynb) |
+| 21 | [AI-Powered LinkedIn Post Generator](21-linkedin-post-generator/) | [Workflow and setup](21-linkedin-post-generator/README.md) | [Python CLI](21-linkedin-post-generator/linkedin_agent.py) · [Streamlit UI](21-linkedin-post-generator/streamlit_app.py) |
 
 The IMDB notebook for Assignment 18 has `Module13` in its original filename. Assignment 13 covers MNIST digit classification.

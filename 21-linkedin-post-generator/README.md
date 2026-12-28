@@ -6,6 +6,8 @@ A LinkedIn post generator with a Streamlit interface and a Python CLI. Both acce
 
 [Open the live Streamlit app](https://nazmul-linkedin-post-generator.streamlit.app/)
 
+[Watch the demo video](Ostad_M_A-21.mp4)
+
 ## Setup
 
 Use Python 3.11 or later. From this folder, run the following commands on macOS or Linux.

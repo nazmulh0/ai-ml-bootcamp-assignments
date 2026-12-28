@@ -4,6 +4,8 @@
 
 A LinkedIn post generator with a Streamlit interface and a Python CLI. Both accept a topic and a language and show the classification, a short reason, the writer that ran, and the final post.
 
+[Open the live Streamlit app](https://nazmul-linkedin-post-generator.streamlit.app/)
+
 ## Setup
 
 Use Python 3.11 or later. From this folder, run the following commands on macOS or Linux.

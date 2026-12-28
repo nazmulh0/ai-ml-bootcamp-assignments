@@ -1,0 +1,15 @@
+Module 19 Assignment
+Fine-Tuning a Transformer for Emotion Classification
+
+Use the DAIR.AI Emotion dataset as a proxy for customer experience messages.
+https://huggingface.co/datasets/dair-ai/emotion
+
+The assignment covers five parts.
+
+1. Explain self-attention, encoder and decoder roles, and the data efficiency of pretrained models.
+2. Inspect the six emotion labels and their class counts across the supplied splits. Tokenize the texts with the selected model's tokenizer.
+3. Fine-tune a compact transformer for six-class classification. Record the training settings and select the checkpoint using validation results.
+4. Report test accuracy, macro F1, and per-class precision, recall, and F1. Predict the emotion for at least three original messages and inspect two test errors.
+5. Discuss difficult classes, likely confusions, and how performance could change on Bengali messages or real customer support tickets.
+
+Submit the Colab notebook with the workflow, actual settings, results, and analysis.

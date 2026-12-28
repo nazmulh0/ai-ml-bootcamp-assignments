@@ -25,5 +25,6 @@ Each folder pairs the original assignment questions with my submission. The note
 | 17 | [Heart disease prediction API with FastAPI and Docker](17-heart-disease-api/) | [Question](17-heart-disease-api/question.txt) | [Repository](https://github.com/nazmulh0/heart-disease-prediction-api) |
 | 18 | [IMDB sentiment analysis](18-imdb-sentiment-analysis/) | [Question](18-imdb-sentiment-analysis/question.txt) | [Notebook](18-imdb-sentiment-analysis/Module13_IMDB_Sentiment_NazmulHossain.ipynb) |
 | 19 | [Transformer emotion classification](19-transformer-emotion-classification/) | [Question](19-transformer-emotion-classification/question.txt) | [Notebook](19-transformer-emotion-classification/Module_19_NazmulHossain.ipynb) |
+| 20 | [TeleSupport AI](20-telesupport-ai/) | [Question](20-telesupport-ai/question.txt) | [Notebook](20-telesupport-ai/Module_20_NazmulHossain.ipynb) |
 
 The IMDB notebook for Assignment 18 has `Module13` in its original filename. Assignment 13 covers MNIST digit classification.

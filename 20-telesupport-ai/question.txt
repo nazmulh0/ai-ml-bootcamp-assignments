@@ -1,0 +1,10 @@
+Module 20 Assignment
+TeleSupport AI
+
+Build a Google Colab prototype for telecom customer support with two parts.
+
+1. Define a Pydantic schema for support tickets. Extract structured data from raw customer messages using a cloud model with the OpenAI SDK. Run the extraction with a local Ollama model and compare the two approaches.
+2. Define Python tools for telecom support and give a LangChain agent access to them. Demonstrate how the agent selects tools in an interactive session and test it on representative support requests.
+
+Official assignment brief
+https://docs.google.com/document/d/1zOq6mS41d7bPCfaTjmR0USUUGZ81pDKIutxGdNJ66KI/edit

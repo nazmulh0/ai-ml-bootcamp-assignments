@@ -1,0 +1,34 @@
+Module 22 · Set A
+Business Assistant Chatbot with Tools and a LangGraph Workflow
+Source: https://ostad.app/dashboard/my-courses/6a15e7d886484e92621c21ff/module/6a15e7dd86484e92621c22e5/assignment/6b3688b18cb022c62e77dacc
+
+A small trading company needs an assistant that routes staff requests to tools.
+
+Part A (25 marks)
+Create a safe calculator that rejects letters, a fixed-rate currency converter
+using the resource box, and a third business tool. Give each a one-line
+description. Run a LangChain agent on these five requests and show both the
+tool used (or none) and the final answer.
+1. What is 48 × 275 + 1200?
+2. Convert 350 EUR to BDT.
+3–4. Two requests for the custom tool.
+5. A request needing no tool.
+
+Part B (25 marks)
+Add a fourth tool using a real free API. Demonstrate two valid inputs and
+one invalid input. Catch errors inside the tool and explain the handling
+in two or three lines.
+
+Part C (30 marks)
+Use at least three LangGraph nodes and shared conversation state. Draw or
+describe the graph. Route amounts above 100,000 BDT to a human approval
+node before replying. Show the ordered paths for one small and one large
+request.
+
+Part D (20 marks)
+Diagnose and fix three failures: skipping the conversion tool, passing
+'price of 5 pens' to the calculator, and looping forever at approval.
+Give five one-line best practices for tools.
+
+Submit an executed Colab notebook named Module_22_Set_A_YourName.ipynb
+with Anyone with the link → Viewer access.

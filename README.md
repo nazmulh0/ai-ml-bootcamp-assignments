@@ -27,5 +27,6 @@ Each folder includes an assignment brief and its submission. The notebooks retai
 | 19 | [Transformer emotion classification](19-transformer-emotion-classification/) | [Question](19-transformer-emotion-classification/question.txt) | [Notebook](19-transformer-emotion-classification/Module_19_NazmulHossain.ipynb) |
 | 20 | [TeleSupport AI](20-telesupport-ai/) | [Question](20-telesupport-ai/question.txt) | [Notebook](20-telesupport-ai/Module_20_NazmulHossain.ipynb) |
 | 21 | [AI-Powered LinkedIn Post Generator](21-linkedin-post-generator/) | [Workflow and setup](21-linkedin-post-generator/README.md) | [Python CLI](21-linkedin-post-generator/linkedin_agent.py) · [Streamlit UI](https://nazmul-linkedin-post-generator.streamlit.app/) · [Demo video](21-linkedin-post-generator/Ostad_M_A-21.mp4) |
+| 22 | [Business Assistant Chatbot with LangGraph](22-business-assistant/) | [Question](22-business-assistant/question.txt) | [Notebook](22-business-assistant/Module_22_Set_A_NazmulHossain.ipynb) |
 
 The IMDB notebook for Assignment 18 has `Module13` in its original filename. Assignment 13 covers MNIST digit classification.
